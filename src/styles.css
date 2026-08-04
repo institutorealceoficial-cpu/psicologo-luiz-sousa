@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root{
+  --bg:#0d0d0d;
+  --panel:#121212;
+  --panel2:#161616;
+  --gold:#d4af37;
+  --gold2:#f3e5ab;
+  --text:#e5d3b3;
+  --muted:#c5a059;
+}
+
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--bg); color:var(--text); font-family:Inter, sans-serif; }
+.font-serif { font-family:"Cormorant Garamond", serif; }
+
+@keyframes floatGlow { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+@keyframes pingSoft { 75%,100%{transform:scale(1.6); opacity:0} }
+.animate-floatGlow { animation: floatGlow 6s ease-in-out infinite; }
+.animate-pingSoft { animation: pingSoft 1.8s cubic-bezier(0,0,.2,1) infinite; }
